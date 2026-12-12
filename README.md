@@ -2,6 +2,8 @@
 
 微信 4.x 登录用户信息与密钥读取工具。
 
+![图片](https://github.com/yinhuacha869/ReadWeixinKey/blob/main/out_img.png)
+
 ## 输出字段
 
 | 字段 | 说明 |
