@@ -1,6 +1,6 @@
 # ReadWeixinKey
 
-微信 4.x 登录用户信息与密钥读取工具。
+从微信4.x 进程中获取数据库密钥/图片密钥/表情密钥，确保微信已登录，非HOOK方式，微信登录后可以在任何时机获取
 
 ![图片](https://github.com/yinhuacha869/ReadWeixinKey/blob/main/out_img.png)
 
