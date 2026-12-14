@@ -15,7 +15,7 @@
 | ImageXorKey | 图片异或密钥,十六进制与十进制各显示一次 |
 | ImageAesKey | 图片 AES 密钥,16 个字符 |
 | DbKey | 数据库密钥,64 位小写十六进制 |
-| EmoticonAesKey | 表情 AED 密钥,32 位小写十六进制 |
+| EmoticonAesKey | 表情 AES 密钥,32 位小写十六进制 |
 
 空值显示 `(空)`,没有读到的密钥显示 `(未获取到)`。
 
