@@ -15,7 +15,7 @@
 | ImageXorKey | 图片异或密钥,十六进制与十进制各显示一次 |
 | ImageAesKey | 图片 AES 密钥,16 个字符 |
 | DbKey | 数据库密钥,64 位小写十六进制 |
-| EmoticonAesKey | 表情缓存密钥,32 位小写十六进制 |
+| EmoticonAesKey | 表情 AED 密钥,32 位小写十六进制 |
 
 空值显示 `(空)`,没有读到的密钥显示 `(未获取到)`。
 
@@ -41,7 +41,7 @@
 
 ### EmoticonAesKey
 
-- 是什么:16 字节密钥的 32 位十六进制表示,是账号级表情缓存密钥。
+- 是什么:16 字节密钥的 32 位十六进制表示,是账号级表情解密密钥。
 - 用在哪:`DataDir\cache\{yyyy-MM}\Emoticon\` 与 `DataDir\business\emoticon\Persist\`。
 - 怎么用:每个文件整体做 AES-128-CBC 解密,IV 取密钥本身,解密后去掉 PKCS#7 填充,得到 GIF、PNG、JPEG、WebP、BMP 或 `wxgf`(wxgf 还需要再做一次解码)。缓存文件名通常是明文的 MD5,可用来校验密钥是否正确。
 
